@@ -1,0 +1,197 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+}
+
+canvas{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+}
+
+/* REGALO */
+
+#regalo{
+    position:fixed;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    z-index:10;
+    cursor:pointer;
+}
+
+.caja{
+    font-size:10rem;
+
+    animation:flotar 2s infinite ease-in-out;
+}
+
+#regalo p{
+    margin-top:20px;
+    font-size:1.2rem;
+}
+
+/* MENSAJE */
+
+#mensaje{
+
+    position:fixed;
+    width:100%;
+    height:100vh;
+
+    display:none;
+
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    z-index:10;
+}
+
+#mensaje h1{
+
+    font-size:5rem;
+
+    text-shadow:
+        0 0 10px hotpink,
+        0 0 20px hotpink,
+        0 0 40px hotpink;
+}
+
+#mensaje h2{
+
+    margin-top:20px;
+    color:gold;
+    font-size:2rem;
+}
+
+#mensaje p{
+
+    margin-top:20px;
+    max-width:700px;
+    font-size:1.4rem;
+}
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+/* PASTEL */
+
+#pastel{
+
+    position:fixed;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    color:white;
+
+    z-index:30;
+}
+
+.cake{
+
+    font-size:8rem;
+}
+
+#vela{
+
+    font-size:3rem;
+
+    cursor:pointer;
+
+    animation:parpadeo 0.8s infinite;
+}
+
+#pastel p{
+
+    margin-top:10px;
+}
+
+#deseo{
+
+    position:fixed;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    color:white;
+
+    z-index:30;
+}
+
+#deseo h2{
+
+    color:gold;
+
+    font-size:3rem;
+}
+
+#deseo p{
+
+    margin-top:15px;
+
+    font-size:1.5rem;
+}
+#llama{
+    width:20px;
+    height:35px;
+
+    background:orange;
+
+    border-radius:50% 50% 50% 50%;
+
+    animation:fuego .5s infinite alternate;
+}
+@keyframes parpadeo{
+
+    0%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:.5;
+    }
+
+    100%{
+        opacity:1;
+    }
+}
